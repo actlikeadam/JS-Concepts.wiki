@@ -1,1 +1,1 @@
-Welcome to the JS-Concepts wiki!
+* Wel* * come to the JS-Concepts wiki!
